@@ -1,2 +1,2 @@
-# gallery-
-gallery for 20 images
+Group members: - MUNYANDINDA INEZA Charite
+               - KANYANKORE KEZA Alpha
